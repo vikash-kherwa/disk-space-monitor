@@ -1,14 +1,15 @@
 # Disk Space Monitor
 
-A Bash script that monitors disk usage and sends an alert when disk space usage becomes high.
+A Bash script that monitors disk usage and sends alerts when disk space usage becomes high.
 
 ---
 
 ## Features
 
 - Checks filesystem disk usage
-- Displays warning message
-- Sends email alert using mail command
+- Displays warning messages
+- Sends email alerts using Linux mail utility
+- Supports automated monitoring using cron jobs
 - Simple Linux monitoring automation
 
 ---
@@ -20,7 +21,8 @@ A Bash script that monitors disk usage and sends an alert when disk space usage 
 - df command
 - awk
 - grep
-- mail utility
+- Linux mail utility
+- Cron jobs
 
 ---
 
@@ -59,6 +61,20 @@ bash disk_space_monitor.sh
 
 ---
 
+## Optional Cron Job Automation
+
+```bash
+crontab -e
+```
+
+Example:
+
+```bash
+05 01 * * * /home/vagrant/scripts/file_system_status.sh
+```
+
+---
+
 ## Learning Outcome
 
 Through this project, I practiced:
@@ -66,5 +82,6 @@ Through this project, I practiced:
 - Disk monitoring in Linux
 - Bash scripting basics
 - Using Linux commands together
-- Alert automation concepts
+- Email alert automation
+- Cron job scheduling
 - Filesystem usage monitoring
